@@ -75,7 +75,7 @@ if (preview) {
       this.log('resume', 'activity.resumed', {}, now() - 1500000);
       this.log('test', 'activity.test_shift', { s: '30' }, now() - 600000);
       receive({ type: 'config', config: this.config });
-      receive({ type: 'about', version: '1.2.0', config_path: 'C:\\Users\\utente\\AppData\\Roaming\\oled-guard\\config.json', log_dir: 'C:\\Users\\utente\\AppData\\Roaming\\oled-guard\\logs' });
+      receive({ type: 'about', version: '1.2.1', config_path: 'C:\\Users\\utente\\AppData\\Roaming\\oled-guard\\config.json', log_dir: 'C:\\Users\\utente\\AppData\\Roaming\\oled-guard\\logs' });
       receive({ type: 'activity', events: this.activity });
       this.sendApps();
       this.sendMonitors();

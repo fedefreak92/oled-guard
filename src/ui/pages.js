@@ -1183,7 +1183,7 @@ PAGES.avanzate = {
 // ------------------------------------------------------------------ informazioni
 
 // Novita' per versione: [versione, numero di voci]; testi "about.changes.<versione>.<n>".
-const CHANGES = [['1.2.0', 7], ['1.1.0', 5], ['1.0.0', 7]];
+const CHANGES = [['1.2.1', 5], ['1.2.0', 7], ['1.1.0', 5], ['1.0.0', 7]];
 
 PAGES.informazioni = {
   build(root) {
