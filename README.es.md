@@ -68,7 +68,7 @@ logotipos) y muestra señales en directo y estadísticas de uso.
    más: el runtime de C++ va incluido y el runtime WebView2 de la ventana ya viene con
    Windows 11 (en Windows 10 la app te indica dónde conseguirlo, y la protección
    funciona desde la bandeja sin él).
-3. La versión todavía no está firmada (ver la [Code signing policy](CODE_SIGNING_POLICY.md)), así que Windows SmartScreen muestra un aviso la primera
+3. La versión no está firmada, así que Windows SmartScreen muestra un aviso la primera
    vez: elige *Más información → Ejecutar de todas formas*.
 4. Sigue los tres pasos: idioma, pantalla OLED y un breve resumen.
 

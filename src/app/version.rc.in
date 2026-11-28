@@ -1,4 +1,4 @@
-// Nome e versione del prodotto nell'exe (Proprieta' > Dettagli, SmartScreen, SignPath).
+// Nome e versione del prodotto nell'exe (Proprieta' > Dettagli, SmartScreen).
 // Generato da CMake con configure_file: la versione viene da project() in CMakeLists.txt.
 #include <winver.h>
 

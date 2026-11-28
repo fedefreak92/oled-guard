@@ -80,7 +80,7 @@ and shows live signals and usage statistics.
    the C++ runtime is built in, and the WebView2 runtime for the window already comes
    with Windows 11 (on Windows 10 the app tells you where to get it, and protection
    works from the tray without it).
-3. The release is not code-signed yet (see the [Code signing policy](CODE_SIGNING_POLICY.md)), so Windows SmartScreen shows a warning on the
+3. The release is not code-signed, so Windows SmartScreen shows a warning on the
    first run: choose *More info → Run anyway*.
 4. Follow the three setup steps: language, the OLED display, a short summary.
 

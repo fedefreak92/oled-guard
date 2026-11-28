@@ -69,7 +69,7 @@ und Nutzungsstatistiken.
    installiert werden: Die C++-Laufzeit ist enthalten, und die WebView2-Runtime für
    das Fenster ist in Windows 11 schon vorhanden (unter Windows 10 sagt dir die App, wo
    du sie bekommst; der Schutz funktioniert auch ohne sie über den Infobereich).
-3. Das Release ist noch nicht signiert (siehe [Code signing policy](CODE_SIGNING_POLICY.md)), daher zeigt Windows SmartScreen beim ersten Start
+3. Das Release ist nicht signiert, daher zeigt Windows SmartScreen beim ersten Start
    eine Warnung: *Weitere Informationen → Trotzdem ausführen*.
 4. Folge den drei Schritten: Sprache, OLED-Bildschirm, kurze Zusammenfassung.
 
